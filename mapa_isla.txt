@@ -1,0 +1,29 @@
+Mapa de la Isla de Neverland
+Formato NODOS: id Nombre "pista en camba"
+Formato ARISTAS: origen destino costo
+NODOS
+0 Jolly_Roger "El barco ta anclao en el agua papi onde los piratas duermen"
+1 Pegleg_Point "Busca onde el cojo pone su pata en la arena bicho"
+2 Indian_Camp "Los indios bailan y bailan sin parar causa entre los arboles"
+3 Hanging_Tree "El arbol colgado da mucha sombra viejito es el que no tiene hojas"
+4 Lost_Boys_Camp "Los pichis andan escondidos por aca macho en la montana"
+5 Skull_Rock "Onde ta la calavera grande loco con los huesos al sol"
+6 Mermaid_Lagoon "Las sirenas cantan en el agua wawawa cuidao que te jalan"
+7 Crocodile_Creek "El cocodrilo cuida el paso del rio bicho no te acerques"
+8 Cannibal_Cove "Cuidao con los canibales papi que aca hay achuras de sobra"
+ARISTAS
+0 1 5
+0 2 8
+1 2 3
+1 7 6
+2 3 4
+2 4 7
+3 4 2
+3 5 9
+4 5 5
+4 6 8
+5 6 3
+6 7 4
+7 8 6
+8 6 5
+2 7 10

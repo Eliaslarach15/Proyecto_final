@@ -1,0 +1,11 @@
+Pistas en habla camba por ubicacion
+Formato: NombreNodo|pista completa
+Jolly_Roger|El barco ta anclao onde los piratas guardan el ron papi
+Pegleg_Point|Busca onde el cojo pone su pata en la arena bicho
+Indian_Camp|Los indios bailan sin parar entre los arboles causa
+Hanging_Tree|El arbol colgado da sombra viejito el que no tiene hojas
+Lost_Boys_Camp|Los pichis andan escondidos en la montana macho
+Skull_Rock|Onde ta la calavera con los huesos al sol loco
+Mermaid_Lagoon|Las sirenas cantan en el agua wawawa cuidao
+Crocodile_Creek|El cocodrilo cuida el paso del rio no te acerques bicho
+Cannibal_Cove|Cuidao con los canibales que hay achuras de sobra papi
